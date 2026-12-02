@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');:root{--paper:#f7f4ee;--white:#fffdfa;--ink:#252923;--muted:#62645e;--green:#263a30;--gold:#b18b57;--line:#ddd8cd}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%;display:block}.container{width:min(1200px,calc(100% - 64px));margin:auto}.nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:14px;white-space:nowrap}.monogram{font:42px 'Playfair Display',serif;border-right:1px solid var(--gold);padding-right:16px}.brand strong{display:block;letter-spacing:.19em;font-size:13px}.brand small{font-size:10px;letter-spacing:.16em;color:var(--muted)}.links{display:flex;align-items:center;gap:28px;font-size:13px}.links a:hover,.textlink:hover{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:14px 22px;border-radius:4px;background:var(--green);color:white;border:1px solid var(--green);transition:.2s}.btn:hover{background:#405c4b;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--ink);border-color:#9d9a8f}.menu{display:none;background:transparent;border:0;font-size:27px}.hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:600px;align-items:stretch;border-top:1px solid var(--line)}.hero-copy{padding:85px 45px 80px max(32px,calc((100vw - 1200px)/2));align-self:center}.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#8c744e;font-weight:700}h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:400}h1{font-size:clamp(46px,5.1vw,82px);line-height:1.12;letter-spacing:-.035em;margin:24px 0}h1 em{font-style:normal;color:#72816d}.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:35px}.hero-art{position:relative;overflow:hidden;background:#e9e4d9;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:40px 36px;border-top-left-radius:230px}.hero-art img{width:100%;height:100%;object-fit:cover;box-shadow:0 12px 30px #00000013}.hero-art img:first-child{grid-row:span 2}.hero-art .art-label{position:absolute;right:30px;bottom:24px;background:var(--green);color:white;padding:12px 18px;font-size:11px;letter-spacing:.12em}.strip{background:var(--green);color:white;padding:25px 0}.strip .container{display:flex;justify-content:space-between;gap:20px;align-items:center}.strip span{font-size:12px;letter-spacing:.09em}.strip b{color:#e2c59b;font-weight:500}.section{padding:95px 0}.section.alt{background:var(--white)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:34px}.section h2{font-size:clamp(35px,4vw,57px);line-height:1.2;margin:12px 0}.section-intro{max-width:650px;color:var(--muted);line-height:1.75}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}.filter{border:1px solid var(--line);background:transparent;padding:10px 18px;cursor:pointer;border-radius:40px;color:var(--ink)}.filter.active{background:var(--green);color:white}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}.project{display:block}.project[hidden]{display:none}.project-image{height:300px;background:#e6e0d5;overflow:hidden;border-radius:3px;display:flex;align-items:center;justify-content:center;padding:16px}.project-image img{width:100%;height:100%;object-fit:contain;transition:transform .35s}.project:hover img{transform:scale(1.035)}.project-meta{display:flex;justify-content:space-between;gap:10px;color:#7b765f;font-size:12px;margin-top:18px}.project h3{font-size:29px;margin:9px 0}.project p{color:var(--muted);line-height:1.6;margin:0}.arrow{font-size:25px;color:var(--gold)}.wide-feature{margin-top:32px;padding:28px 32px;border:1px solid var(--line);display:flex;justify-content:space-between;gap:25px;align-items:center;background:#f1ede5}.wide-feature h3{font-size:27px;margin:8px 0}.wide-feature p{color:var(--muted);margin:0;line-height:1.6}.duo{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.quote{font:clamp(26px,3vw,42px)/1.4 'Playfair Display',serif}.details{display:grid;grid-template-columns:1fr 1fr;gap:16px}.detail{border-top:1px solid var(--line);padding:18px 0}.detail strong{display:block;margin-bottom:8px}.detail p{color:var(--muted);line-height:1.65;margin:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}.step{border-top:1px solid var(--gold);padding-top:20px}.step span{color:var(--gold)}.step h3{font-size:25px;margin:12px 0}.step p{font-size:14px;line-height:1.65;color:var(--muted)}.timeline{border-left:1px solid var(--gold);padding-left:25px}.timeline-item{margin-bottom:26px}.timeline-item b{color:#9a7950;font-size:13px}.timeline-item h3{font-size:23px;margin:6px 0}.timeline-item p{color:var(--muted);margin:0;line-height:1.6}.contact{background:var(--green);color:white;padding:90px 0}.contact h2{font-size:clamp(38px,5vw,68px);max-width:700px;margin:15px 0}.contact p{color:#d5dcd4;line-height:1.75;max-width:660px}.contact .btn{background:#f7f4ee;color:var(--green);border-color:#f7f4ee}.footer{padding:24px 0;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}.detail-hero{padding:85px 0 55px}.detail-hero h1{max-width:900px}.detail-photo{max-height:620px;object-fit:contain;margin:30px auto;background:#eee9df;padding:20px;width:100%}.detail-layout{display:grid;grid-template-columns:1.5fr .7fr;gap:80px;padding-bottom:90px}.detail-layout p{line-height:1.8;color:var(--muted)}.detail-layout h2{font-size:37px}.sidepanel{background:#eeeae1;padding:28px;align-self:start}.sidepanel strong{display:block;margin-bottom:14px}.sidepanel p{margin-bottom:22px}.back{display:inline-block;margin-top:30px;color:#82683f}@media(max-width:900px){.nav{height:76px}.menu{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--white);padding:24px 32px;flex-direction:column;align-items:flex-start;z-index:20;box-shadow:0 10px 20px #0001}.links.open{display:flex}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 32px}.hero-art{height:480px;border-top-left-radius:160px}.duo{gap:30px}.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.container{width:calc(100% - 36px)}.brand strong{font-size:11px}.brand small{font-size:8px}.monogram{font-size:32px}.hero-copy{padding:55px 18px}.hero-art{height:340px;padding:20px;gap:7px;border-top-left-radius:110px}.hero-art .art-label{font-size:9px;right:15px;bottom:12px}.strip .container{flex-direction:column;align-items:flex-start}.section{padding:65px 0}.section-head{display:block}.project-grid,.duo,.detail-layout{grid-template-columns:1fr}.project-image{height:250px}.wide-feature{display:block;padding:24px}.wide-feature .btn{margin-top:18px}.steps{gap:15px}.footer{display:block}.detail-hero{padding-top:55px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Direction éditoriale — matières, arrondis et identités de projets */
+:root{--paper:#f8f4ed;--white:#fffcf7;--ink:#292720;--green:#28372d;--gold:#b38b55}
+body{background:radial-gradient(ellipse at 8% 16%,#fffaf3 0%,transparent 38%),var(--paper)}
+.btn{border-radius:999px}.hero{background:linear-gradient(115deg,#faf6f0 0%,#f4eee6 56%,#eee4d7 100%)}
+.hero-art.hero-material{min-height:560px;border-top-left-radius:48% 65%;display:block;padding:0;isolation:isolate;background:repeating-linear-gradient(116deg,#e3d1ba 0px,#e9dac7 3px,#e1cbb3 5px,#eadbc8 11px);overflow:hidden}
+.material-arch{position:absolute;inset:5% 5% -10% 16%;border-radius:48% 48% 0 0;background:radial-gradient(ellipse at 38% 30%,#efe5d5,#c4a98b 65%,#9e7d60);box-shadow:inset 18px 0 25px #fff9, -15px 10px 35px #69523b26}
+.material-stone{position:absolute;inset:29% 17% -7% 26%;border-radius:46% 46% 0 0;background:linear-gradient(145deg,#f8f2e9a8,#d4bda0bb),repeating-linear-gradient(9deg,transparent 0 13px,#96795730 14px 15px);box-shadow:0 0 0 17px #f8ebda75,0 28px 60px #48352133}
+.material-slat{position:absolute;right:0;top:0;width:29%;height:100%;background:repeating-linear-gradient(90deg,#654a32 0 8px,#b99169 9px 16px,#d4b28d 17px 22px);box-shadow:-18px 0 30px #2c1d1526}
+.material-circle{position:absolute;width:190px;height:190px;left:34%;top:40%;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fbe3aa,#bd8d49 45%,#74532f 75%,#d9b777 90%);box-shadow:0 20px 35px #3e2c2740}
+.hero-material .art-label{border-radius:999px;background:#29362dbf;backdrop-filter:blur(8px)}
+#projets{position:relative;overflow:hidden;background:radial-gradient(ellipse at 90% 0%,#e4d6c5 0%,transparent 44%),radial-gradient(ellipse at 0% 90%,#e9dfd1 0%,transparent 42%),#f8f4ed}
+#projets:before{content:'';position:absolute;width:560px;height:560px;right:-270px;top:20px;border:1px solid #bda58466;border-radius:50%;pointer-events:none}
+.project-grid-editorial{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 30px}.project-card{min-width:0;border-radius:38px;background:#fffcf8;border:1px solid #e6ded2;overflow:hidden;box-shadow:0 18px 45px #4c38200c;transition:transform .3s,box-shadow .3s}.project-card:hover{transform:translateY(-7px);box-shadow:0 27px 60px #4c382023}.project-card:focus-visible{outline:3px solid #ad8757;outline-offset:5px}.project-stage{height:310px;position:relative;display:flex;justify-content:center;align-items:center;isolation:isolate;overflow:hidden;border-radius:36px 36px 100px 36px}.project-stage:before{content:'';position:absolute;inset:0;z-index:-2}.project-itour .project-stage:before{background:linear-gradient(125deg,#f0eddf,#c5d0b7)}.project-montval .project-stage:before{background:linear-gradient(135deg,#eee5e3,#d3c5ca)}.project-comptoir .project-stage:before{background:linear-gradient(135deg,#f1ecdc,#d5ddc3)}.project-lisiere .project-stage:before{background:linear-gradient(135deg,#f6eadd,#e6cdb5)}
+.stage-arch{position:absolute;z-index:-1;width:75%;height:115%;top:18%;left:14%;border-radius:50% 50% 0 0;background:linear-gradient(145deg,#ffffff8a,#fff7),repeating-linear-gradient(9deg,transparent 0 15px,#aa947019 16px 17px);box-shadow:0 0 0 17px #ffffff4d,0 20px 45px #55402b19}.project-montval .stage-arch{transform:rotate(-15deg);left:28%;background:linear-gradient(145deg,#fff9,#e8dde6aa)}.project-comptoir .stage-arch{transform:rotate(16deg);left:0}.project-lisiere .stage-arch{transform:rotate(-10deg);left:23%}
+.project-logo{text-align:center;padding:20px;position:relative;z-index:1}.logo-itour{font:600 clamp(55px,7vw,92px) 'DM Sans',sans-serif;letter-spacing:-.09em;color:#344c2d}.pin{font:normal 75px Georgia,serif;color:#ae8d46;display:block;line-height:.75;letter-spacing:0}.logo-montval{font:500 clamp(35px,4.5vw,57px)/1.04 'Playfair Display',serif;color:#3a3539}.skyline{font:44px Georgia,serif;display:block;color:#b28759}.logo-comptoir{font:600 clamp(30px,3.7vw,46px)/1.12 'Playfair Display',serif;color:#304c32;letter-spacing:.04em}.sprig{display:block;font:55px Georgia,serif;color:#80915e;margin-bottom:6px}.logo-lisiere{font:500 clamp(30px,3.7vw,46px)/1.08 'Playfair Display',serif;color:#6e4c31;letter-spacing:.07em}.book{display:block;font:75px Georgia,serif;color:#ac7e50;line-height:.65;margin-bottom:20px}.stage-number{position:absolute;left:25px;top:23px;font-size:11px;letter-spacing:.2em;color:#655e54}.stage-cta{position:absolute;bottom:20px;right:22px;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:#fff9;color:#2e322a;font-size:25px;box-shadow:0 4px 18px #0001;transition:transform .3s}.project-card:hover .stage-cta{transform:rotate(45deg)}.project-info{padding:24px 30px 29px}.project-overline{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#89775d}.project-overline span{margin:0 6px}.project-info h3{font-size:32px;margin:10px 0}.project-info p{font-size:14px;min-height:45px}.project-discover{display:inline-block;margin-top:18px;font-size:13px;font-weight:600;border-bottom:1px solid #b38b55;padding-bottom:5px}.logo-note{color:#7b7469;font-size:12px;margin-top:22px}.detail-photo{border-radius:28px}.sidepanel{border-radius:25px}
+@media(max-width:900px){.hero-art.hero-material{min-height:430px}.project-grid-editorial{gap:22px}.project-stage{height:270px}}
+@media(max-width:620px){.hero-art.hero-material{min-height:310px}.material-circle{width:115px;height:115px}.project-grid-editorial{grid-template-columns:1fr}.project-card{border-radius:30px}.project-stage{height:280px;border-radius:28px 28px 80px 28px}.project-info{padding:20px 23px 25px}.logo-itour{font-size:72px}}
+
+/* Fusion éditoriale Claude + matières architecturales */
+:root{--green:#454c2d;--paper:#f8f4ee;--ink:#29261f;--gold:#a47d49}
+html{scroll-padding-top:85px}body{font-family:'DM Sans',Arial,sans-serif}
+.hero-copy h1{font-size:clamp(46px,5.7vw,88px);letter-spacing:-.045em;line-height:1.08}.hero-copy h1 em,.method-section h2 em,.ai-section h2 em,.parcours-section h2 em,.contact h2 em{font-weight:400;color:#a47d49}
+.project-stage{height:340px}.project-real-visual{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:.46;mix-blend-mode:multiply;filter:saturate(.75);transition:transform .4s,opacity .4s;padding:20px}.project-card:hover .project-real-visual{transform:scale(1.04);opacity:.6}.project-logo.brand-lockup{background:#fffcf0e6;border:1px solid #ffffffb8;box-shadow:0 15px 55px #392b231c;backdrop-filter:blur(7px);border-radius:90px;padding:22px 36px;max-width:80%}.brand-wordmark{font:500 clamp(27px,3vw,45px)/1.1 'Playfair Display',Georgia,serif;color:#394a31}.project-montval .brand-wordmark{color:#314e6d}.project-lisiere .brand-wordmark{color:#7b4735}.project-comptoir .brand-wordmark{color:#345536}.stage-arch{opacity:.4}.project-itour .itour-photo{object-position:center top}.project-comptoir .comptoir-photo{object-fit:cover;opacity:.4}.project-montval .montval-photo{object-fit:contain}.project-lisiere .lisiere-photo{object-fit:contain}
+.method-section{background:#fbf8f3}.method-section .section-head{align-items:center}.method-section .section-head h2{max-width:760px}.method-section .section-head p{max-width:310px}.method-section .step{border-top:0;border-left:1px solid #e6ddd0;padding:0 20px}.method-section .step span{font:32px Georgia,serif}.method-section .step small{display:block;margin:15px 0;color:#8c7864;font-size:10px;letter-spacing:.12em}.method-section .step h3{font:25px 'Playfair Display',Georgia,serif}
+.ai-section{background:#444c2e;color:#f7f2e8}.ai-intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.ai-intro h2{font-size:clamp(36px,4vw,58px)}.ai-intro h2 em{color:#d6c0a1}.ai-intro p{font:italic 22px/1.55 'Playfair Display',Georgia,serif}.ai-section .eyebrow{color:#ddd2bc}.ai-table{margin-top:40px}.ai-row{display:grid;grid-template-columns:1fr 1.7fr 1.7fr;gap:30px;border-top:1px solid #ffffff30;padding:20px 0;align-items:start}.ai-row h3{font:22px 'Playfair Display',Georgia,serif;margin:0}.ai-row p{margin:0;font-size:13px;line-height:1.8;color:#f0eee2}.ai-head{font-size:11px;letter-spacing:.17em;color:#d7c5a7}
+.parcours-section{background:#faf7f1}.parcours-section .duo{align-items:start}.career{margin-top:35px}.career>div{display:grid;grid-template-columns:130px 1fr;gap:20px;border-bottom:1px solid #e7ded2;padding:17px 0}.career time{font-size:11px;letter-spacing:.09em;color:#9a7d58}.career p{margin:0;line-height:1.65;color:#7b7167;font-size:14px}.career strong{font:21px 'Playfair Display',Georgia,serif;color:#29261f}.skill-panel h3{font-size:11px;letter-spacing:.18em;margin:25px 0 15px}.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{border:1px solid #e4dcd1;background:#fffcf7;border-radius:25px;padding:9px 13px;font-size:12px}.skill-panel p{color:#73695f}
+.contact{background:#eee6da;color:#2b2924;text-align:center}.contact h2{margin:15px auto;font-size:clamp(45px,5vw,70px)}.contact h2 em{color:#a47d49}.contact p{margin:0 auto 30px;color:#6c6459}.contact .eyebrow{color:#8d785c}.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:25px}.contact .btn{background:#454c2d;color:#fff;border-color:#454c2d}.contact .btn.outline{background:transparent;color:#454c2d}.contact small{letter-spacing:.14em;color:#6c6459}
+@media(max-width:900px){.ai-intro{grid-template-columns:1fr;gap:10px}.ai-row{gap:15px}.career>div{grid-template-columns:100px 1fr}}
+@media(max-width:620px){.ai-row{grid-template-columns:1fr;gap:9px}.ai-head{display:none}.method-section .step{padding:0 12px}.method-section .section-head{display:block}.project-stage{height:280px}.career>div{grid-template-columns:1fr;gap:5px}.hero-copy h1{font-size:48px}}
+
+/* Précisions sur la formation */
+.learning-note{font-size:.86rem;line-height:1.65;opacity:.82;margin:12px 0 26px;max-width:48ch}
+
+/* CARTES MATIERES - IDENTITES ORIGINALES */
+.project-grid-editorial{gap:25px}.project-card{border-radius:28px;box-shadow:0 12px 32px #44382a18}.project-stage{height:300px;border-radius:27px 27px 0 0;isolation:isolate}.project-stage::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}.project-original-logo{position:relative;z-index:2;display:block;max-width:78%;max-height:79%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 7px 12px #2e2b211f)}
+/* Vert d'eau: carreaux vernisses et joints dores */
+.project-comptoir .project-stage{background-color:#799d92;background-image:linear-gradient(90deg,transparent calc(100% - 3px),#c8a86a calc(100% - 3px)),linear-gradient(0deg,transparent calc(100% - 3px),#c8a86a calc(100% - 3px)),radial-gradient(ellipse at 24% 16%,#bdd3c4 0%,#84aa9e 38%,#5c8279 100%);background-size:104px 104px,104px 104px,100% 100%}.project-comptoir .project-stage:after{background:linear-gradient(135deg,#ffffff4d,transparent 40%,#1b544222 90%)}.project-comptoir .project-original-logo{max-height:82%;max-width:65%;filter:drop-shadow(0 7px 9px #183c3b45)}
+/* Lisiere: enduit mineral rose / terre cuite */
+.project-lisiere .project-stage{background:radial-gradient(ellipse at 25% 20%,#f7eee5,#e6cfc1 65%,#d6b6a6)}.project-lisiere .project-stage:after{background:repeating-linear-gradient(105deg,#ffffff14 0px,#9a71570a 2px,#ffffff00 5px)}.project-lisiere .project-original-logo{max-width:89%;max-height:91%;mix-blend-mode:multiply}
+/* iTour: travertin creme et cuivre */
+.project-itour .project-stage{background:repeating-linear-gradient(169deg,#f1e8dc 0px,#faf4e9 7px,#d8c4aa 9px,#f0e5d5 22px)}.project-itour .project-stage:after{background:radial-gradient(ellipse at center,#ffffff7a,transparent 73%)}.project-itour .project-original-logo{max-width:70%;max-height:85%;mix-blend-mode:multiply}
+/* Montval: pierre bleue veinee or */
+.project-montval .project-stage{background:linear-gradient(130deg,#7d9db2 0%,#b9cdd5 27%,#dae1e2 47%,#7e9eb2 77%,#526f8b 100%)}.project-montval .project-stage:after{background:linear-gradient(158deg,transparent 0 31%,#e1c99a 31.2%,transparent 31.6% 67%,#d8b97c 67.3%,transparent 67.7%),linear-gradient(18deg,transparent 0 58%,#f3e2bd 58.2%,transparent 58.6%)}.project-montval .project-original-logo{background:#fffdf8ed;padding:22px;border-radius:14px;max-width:83%;max-height:65%;box-shadow:0 10px 25px #1934492c}
+@media(max-width:620px){.project-stage{height:240px}}
+
+/* Matières photographiques et reliefs visibles — version validée */
+.project-card .project-stage::before{background:none!important;display:none!important}
+.project-card .project-stage::after{z-index:0;opacity:.22;pointer-events:none}
+.project-card .project-original-logo{z-index:2}
+.project-comptoir .project-stage{background:#719c8d url('assets/texture-comptoir.jpg') center/cover no-repeat!important}
+.project-lisiere .project-stage{background:#e4c9b7 url('assets/texture-lisiere.png') center/cover no-repeat!important}
+.project-itour .project-stage{background:#e6d6c0 url('assets/texture-itour.png') center/cover no-repeat!important}
+.project-montval .project-stage{background:#7193ac url('assets/texture-montval.jpg') center/cover no-repeat!important}
+.project-comptoir .project-original-logo{max-height:75%;max-width:52%;filter:drop-shadow(0 6px 11px #203e315e)}
+.project-lisiere .project-original-logo{max-width:83%;max-height:84%;mix-blend-mode:multiply}
+.project-itour .project-original-logo{max-width:70%;max-height:83%;mix-blend-mode:multiply}
+.project-montval .project-original-logo{max-width:82%;max-height:65%;background:#fffdf7f2;padding:18px;border-radius:17px;box-shadow:0 13px 32px #152f4359}
+
+/* FINAL: user's actual material photography, no synthetic textures */
+#projets .section-head h2{font-family:'Playfair Display',Georgia,serif}
+#projets .section-head h2::after{content:' — Concevoir avec intention.';font-style:italic;color:#a16c3b}
+.project-grid-editorial{gap:24px}
+.project-card{border-radius:27px;box-shadow:0 14px 30px #33251c23}
+.project-card .project-stage{height:275px;border-radius:27px 27px 0 0;isolation:isolate}
+.project-card .project-stage::after{content:none!important}
+.project-card .project-stage::before{content:none!important}
+.project-comptoir .project-stage{background:#37665b url('assets/ref-comptoir.jpg') center 48%/cover no-repeat!important}
+.project-lisiere .project-stage{background:#c68a76 url('assets/ref-lisiere.jpg') center/cover no-repeat!important}
+.project-itour .project-stage{background:#e6d1b7 url('assets/ref-itour.jpg') center/cover no-repeat!important}
+.project-montval .project-stage{background:#70869a url('assets/ref-montval.jpg') center/cover no-repeat!important}
+.project-card .project-original-logo{position:relative;z-index:2;max-height:73%;max-width:66%;object-fit:contain}
+.project-comptoir .project-original-logo{max-width:44%;max-height:75%;filter:drop-shadow(0 5px 9px #0e3429a8)}
+.project-lisiere .project-original-logo{max-width:70%;max-height:78%;mix-blend-mode:normal;filter:drop-shadow(0 4px 12px #40282070)}
+.project-itour .project-original-logo{max-width:58%;max-height:74%;mix-blend-mode:multiply;filter:drop-shadow(0 5px 10px #4d301b48)}
+.project-montval .project-original-logo{max-width:82%;max-height:62%;padding:19px;background:#fffdf8f5;border-radius:14px;box-shadow:0 9px 24px #172a3c6b}
+.project-card .project-info{background:#fffaf5}
+.project-card .project-discover{color:#8b5427;border-bottom-color:#9c693b}
+@media(max-width:620px){.project-card .project-stage{height:230px}#projets .section-head h2::after{display:block}}
+
+.project-louise .project-stage{background:#23382a;position:relative}.project-louise .louise-cover{width:100%;height:100%;object-fit:cover;display:block}.project-order-note{letter-spacing:.14em;font-size:11px;color:#77705f;margin:10px 0 26px}.louise-hero{background:#23382a;color:#f7f3e9;padding:70px 0 55px}.louise-hero h1{font-size:clamp(48px,7vw,96px);line-height:1.02;margin:20px 0}.louise-hero h1 em{color:#e5bd8d}.louise-hero p{max-width:700px}.louise-hero img{width:100%;max-height:550px;object-fit:contain;margin-top:40px;border-radius:22px}.louise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}.louise-grid article{background:#f3eee7;border-radius:22px;padding:28px}.louise-grid h3{color:#34462f}.louise-charte{display:block;width:100%;max-width:900px;margin:30px auto;border-radius:20px}@media(max-width:700px){.louise-grid{grid-template-columns:1fr}}
+
+.project-louise .project-stage{position:relative}.project-louise .louise-logo-badge{position:absolute;right:12px;bottom:14px;width:27%;max-height:90px;object-fit:contain;background:#f6f3f1;border-radius:9px;padding:4px;box-shadow:0 5px 16px #15251b44}.project-louise .louise-cover{object-fit:contain}
+/* FONDS MODIFIABLES : remplacez les images depuis le bouton « Modifier les images ». */
+.project-card .project-stage{position:relative;background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;}
+.project-card .project-stage::before{display:none!important;}
+.project-comptoir .project-stage{background-image:url("assets/fond-comptoir.jpg")!important;}
+.project-lisiere .project-stage{background-image:url("assets/fond-lisiere.jpg")!important;}
+.project-itour .project-stage{background-image:url("assets/fond-itour.jpg")!important;}
+.project-montval .project-stage{background-image:url("assets/fond-montval.jpg")!important;}
+.project-louise .project-stage{background-image:url("assets/fond-louise.jpg")!important;}
+.project-stage .project-original-logo{position:relative;z-index:2;filter:drop-shadow(0 3px 12px #0003);}
+.edit-panel{position:fixed;right:18px;bottom:18px;z-index:9999;background:#fffaf2;color:#293329;box-shadow:0 12px 45px #0003;border:1px solid #c6bca9;border-radius:18px;padding:18px;width:min(370px,calc(100vw - 36px));max-height:85vh;overflow:auto;font:14px/1.5 Arial,sans-serif}
+.edit-panel[hidden]{display:none}.edit-panel h2{font:22px Georgia,serif;margin:0 0 8px}.edit-panel label{display:block;margin:12px 0 4px;font-weight:bold}.edit-panel input{max-width:100%;font-size:12px}.edit-panel button,.edit-launch{border:0;border-radius:8px;background:#344a38;color:white;padding:11px 14px;cursor:pointer}.edit-launch{position:fixed;right:18px;bottom:18px;z-index:9998;box-shadow:0 8px 24px #0004}.edit-panel .save{width:100%;margin-top:16px}.edit-panel small{display:block;color:#655d50}.edit-panel .close{float:right;background:transparent;color:#263a2b;padding:3px 8px;font-size:20px}.edit-panel .note{font-size:12px;color:#665b4c}
+
+/* ACCUEIL — MATIERES FOURNIES PAR AXELLE, 11 NOVEMBRE 2026 */
+.project-comptoir .project-stage{background:#315f53 url('assets/texture-comptoir.png') center/cover no-repeat!important;}
+.project-itour .project-stage{background:#dfc6a8 url('assets/texture-itour.png') center/cover no-repeat!important;}
+/* Cannelures fines : répétition à taille native, coloration terracotta rosé sans agrandir la texture */
+.project-lisiere .project-stage{background-image:linear-gradient(#c78c76,#c78c76),url('assets/texture-lisiere.png')!important;background-blend-mode:color,normal!important;background-size:auto,auto 53px!important;background-repeat:repeat,repeat!important;background-position:center,center!important;}
+.project-louise .project-stage{background:#213c2b!important;}
+.project-louise .louise-cover{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;}
+.project-louise .louise-logo-badge{display:none!important;}
+
+/* Accueil — références visuelles validées le 11 novembre */
+.project-comptoir .project-stage{background:#1c4b3e url('assets/texture-comptoir-choisie.png') center center/cover no-repeat!important;}
+.project-lisiere .project-stage{background:#bf8472 url('assets/texture-lisiere-rose.png') center center/156px 53px repeat!important;background-blend-mode:normal!important;}
+.project-itour .project-stage{background:#ddc8a8 url('assets/texture-itour-choisie.png') center center/cover no-repeat!important;}
+.project-montval .project-stage{background:#617783 url('assets/texture-montval-hainaut.jpg') center center/cover no-repeat!important;}
+.project-louise .project-stage{background:#213a2b!important;}
+.project-louise .louise-cover{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;}
+.project-stage{overflow:hidden;}
+.project-lisiere .project-original-logo{background:rgba(248,235,220,.92);padding:14px;border-radius:12px;max-width:64%!important;max-height:74%!important;object-fit:contain;}
+.project-itour .project-original-logo{background:rgba(250,245,235,.72);border-radius:12px;padding:12px;max-width:58%!important;max-height:72%!important;object-fit:contain;}
+.project-comptoir .project-original-logo{max-width:50%!important;max-height:76%!important;object-fit:contain;}
+.project-montval .project-original-logo{max-width:68%!important;max-height:66%!important;object-fit:contain;}
+.edit-launch,.edit-panel{display:none!important;}
+
+
+/* ACCUEIL ÉVOLUTIF — 12 novembre 2026 : grille de 3 / 2 / 1 colonnes */
+#projets .project-grid.project-grid-editorial{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ gap:24px!important;
+ align-items:stretch!important;
+}
+#projets .project-grid .project-card{
+ width:auto!important; min-width:0!important; max-width:none!important;
+ grid-column:auto!important; margin:0!important;
+ display:flex!important; flex-direction:column!important;
+ border-radius:25px; overflow:hidden;
+}
+#projets .project-card .project-stage{height:220px!important;min-height:220px!important}
+#projets .project-card .project-info{flex:1;padding:23px 24px 26px!important}
+#projets .project-card .project-info h3{font-size:clamp(23px,2.2vw,31px)!important;margin:12px 0 8px}
+#projets .project-card .project-info p{font-size:15px;line-height:1.5}
+#projets .project-category{
+ display:inline-block; background:#e9c5a6; color:#5c3625;
+ font-size:11px;font-weight:750;letter-spacing:.075em;
+ border-radius:100px;padding:7px 12px;
+}
+#projets .project-montval .project-stage{
+ background:#617783 url('assets/pierre-bleue-hainaut-originale.png') center center/cover no-repeat!important;
+}
+#projets .project-card[hidden]{display:none!important}
+@media(max-width:1050px){
+ #projets .project-grid.project-grid-editorial{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:650px){
+ #projets .project-grid.project-grid-editorial{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+ #projets .project-card .project-stage{height:240px!important}
+}
+
+/* Bannière de recherche de stage */
+.stage-banner{background:#23382A;color:#F6F3F1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding:10px 16px;font-size:14px;line-height:1.4;text-align:center}
+.stage-banner .sb-main{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.stage-banner .sb-dot{width:8px;height:8px;border-radius:50%;background:#E89A5A;flex:none}
+.stage-banner span.sb-extra{color:#C9D6CF}
+.stage-banner a{color:#F6F3F1;text-decoration:none}
+.stage-banner a:hover{text-decoration:underline}
+@media (max-width:700px){.stage-banner .sb-extra{display:none}}
